@@ -2,7 +2,7 @@
 
 A simple modal (popup) built with plain HTML, CSS and JavaScript. No libraries, no frameworks.
 
-<!-- ▶️ **Watch the tutorial:**  -->
+▶️ **Watch the tutorial:**  https://youtu.be/VMpH4oISeVI
 
 ## Features
 
